@@ -23,7 +23,7 @@
 
 설치방법은 아래 링크에 올려두었다.
 
->  github : <https://github.com/syli9526/RaspberryPi/blob/master/SimpleCV.md>
+>  github : <https://github.com/syli9526/RaspberryPi/wiki/SimpleCV>
 
 ##### 4. Zbar 라이브러리 설치
 
